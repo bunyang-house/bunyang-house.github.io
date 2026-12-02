@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light only" />
+  <meta name="supported-color-schemes" content="light" />
   <title>에코델타시티 엘가 로제비앙 | 신비주 실장 직통 분양상담관</title>
   <meta name="description" content="부산 강서구 에코델타시티 엘가 로제비앙 998세대 분양안내. 84타입 축하금 1,300만 원 · 104타입 축하금 1,500만 원. 신비주 실장 010-5628-0056" />
   <meta property="og:type" content="website" />
@@ -21,22 +23,23 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
+      color-scheme: light only;
       --navy: #0F264A;
       --navy-deep: #091933;
       --navy-mid: #1B3E73;
-      --peach: #D97A64;
-      --peach-light: #F8C4B6;
+      --peach: #C95B44;
+      --peach-light: #FFD6C9;
       --peach-soft: #FDF2EE;
-      --peach-border: #F2D7CF;
+      --peach-border: #F2D0C6;
       --white: #FFFFFF;
-      --text: #141E2E;
-      --muted: #556173;
-      --line: rgba(15, 38, 74, 0.10);
+      --text: #0F172A;
+      --muted: #475569;
+      --line: rgba(15, 38, 74, 0.12);
       --radius: 16px;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    * { box-sizing: border-box; margin: 0; padding: 0; forced-color-adjust: none; }
+    html { scroll-behavior: smooth; color-scheme: light only; background: #FFFFFF; }
     body {
       font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
       background: var(--white);
@@ -132,9 +135,9 @@
       inset: 0;
       background: linear-gradient(
         180deg,
-        rgba(9, 25, 51, 0.18) 0%,
-        rgba(9, 25, 51, 0.52) 48%,
-        rgba(9, 25, 51, 0.92) 100%
+        rgba(9, 25, 51, 0.35) 0%,
+        rgba(9, 25, 51, 0.72) 50%,
+        rgba(9, 25, 51, 0.94) 100%
       );
     }
     .hero-inner {
@@ -147,13 +150,13 @@
     }
     .hero-badge {
       display: inline-block;
-      padding: 6px 14px;
+      padding: 7px 14px;
       border-radius: 999px;
-      border: 1px solid rgba(248, 196, 182, 0.55);
-      background: rgba(15, 38, 74, 0.72);
-      color: var(--peach-light);
+      border: 1px solid rgba(255, 214, 201, 0.75);
+      background: rgba(9, 25, 51, 0.86);
+      color: #FFE4DB;
       font-size: 12px;
-      font-weight: 600;
+      font-weight: 700;
       letter-spacing: 0.03em;
       margin-bottom: 14px;
       backdrop-filter: blur(6px);
@@ -164,9 +167,10 @@
       font-weight: 700;
       letter-spacing: -0.02em;
       margin-bottom: 14px;
-      text-shadow: 0 2px 14px rgba(0,0,0,0.28);
+      color: #FFFFFF;
+      text-shadow: 0 2px 16px rgba(0,0,0,0.45);
     }
-    .hero h1 span { color: var(--peach-light); }
+    .hero h1 span { color: #FFD6C9; }
     @media (max-width: 480px) {
       .hero h1 { font-size: 27px; }
       .benefit-pill { padding: 13px 13px; }
@@ -174,9 +178,10 @@
     }
     .hero-sub {
       font-size: 15px;
-      color: rgba(255,255,255,0.90);
+      color: #F8FAFC;
       max-width: 580px;
       margin-bottom: 24px;
+      text-shadow: 0 1px 8px rgba(0,0,0,0.35);
     }
     .benefit-strip {
       display: grid;
@@ -186,12 +191,12 @@
       margin-bottom: 24px;
     }
     .benefit-pill {
-      background: rgba(255, 255, 255, 0.96);
-      border: 1.5px solid var(--peach-light);
+      background: #FFFFFF;
+      border: 2px solid #F5B8A6;
       border-radius: 14px;
       padding: 14px 16px;
       color: var(--navy);
-      box-shadow: 0 10px 24px rgba(9, 25, 51, 0.22);
+      box-shadow: 0 10px 24px rgba(9, 25, 51, 0.28);
     }
     .benefit-pill small {
       display: block;
@@ -202,7 +207,7 @@
     }
     .benefit-pill strong {
       font-size: 18px;
-      color: var(--navy);
+      color: var(--navy-deep);
       font-weight: 700;
     }
     .hero-ctas {
@@ -217,13 +222,13 @@
       gap: 8px;
       padding: 15px 24px;
       border-radius: 12px;
-      background: linear-gradient(135deg, #FAD0C4, var(--peach-light));
+      background: linear-gradient(135deg, #FFE0D6, #FFC6B5);
       color: var(--navy-deep);
       font-weight: 700;
       font-size: 15px;
-      border: none;
+      border: 1.5px solid #FFFFFF;
       cursor: pointer;
-      box-shadow: 0 8px 20px rgba(9, 25, 51, 0.25);
+      box-shadow: 0 8px 20px rgba(9, 25, 51, 0.30);
     }
     .btn-ghost {
       display: inline-flex;
@@ -232,10 +237,10 @@
       gap: 8px;
       padding: 15px 22px;
       border-radius: 12px;
-      background: rgba(15, 38, 74, 0.65);
-      border: 1px solid rgba(255, 255, 255, 0.45);
-      color: var(--white);
-      font-weight: 600;
+      background: rgba(9, 25, 51, 0.85);
+      border: 1.5px solid rgba(255, 255, 255, 0.72);
+      color: #FFFFFF;
+      font-weight: 700;
       font-size: 15px;
       cursor: pointer;
       backdrop-filter: blur(6px);
