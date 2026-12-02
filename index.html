@@ -675,7 +675,7 @@
       </div>
       <div class="hero-ctas">
         <a href="tel:010-5628-0056" class="btn-primary">📞 신비주 실장 바로 전화하기</a>
-        <a href="#contact" class="btn-ghost">📝 VIP 방문 · 잔여세대 문의</a>
+        <a href="https://naver.me/FG3CWEDG" target="_blank" rel="noopener" class="btn-ghost">📝 VIP 방문예약 (네이버폼)</a>
       </div>
     </div>
   </section>
@@ -849,39 +849,19 @@
         </div>
       </div>
 
-      <form class="form-card" id="vipForm">
-        <h3>간편 문자 상담 · 방문 예약 신청</h3>
-        <p class="sub">아래 내용을 입력하시면 신비주 실장 직통 문자로 바로 연결됩니다.</p>
-        <div class="field">
-          <label for="uName">성함</label>
-          <input id="uName" type="text" placeholder="예: 홍길동" required />
-        </div>
-        <div class="field">
-          <label for="uPhone">연락처</label>
-          <input id="uPhone" type="tel" placeholder="예: 010-1234-5678" required />
-        </div>
-        <div class="field">
-          <label for="uType">관심 타입</label>
-          <select id="uType">
-            <option value="84타입(34평 · 축하금 1,300만 원)">84타입 (34평 · 축하금 1,300만 원)</option>
-            <option value="104타입(42평 · 축하금 1,500만 원)">104타입 (42평 · 축하금 1,500만 원)</option>
-            <option value="84·104타입 모두 상담 희망">84·104타입 모두 상담 희망</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="uVisit">상담 방식</label>
-          <select id="uVisit">
-            <option value="모델하우스 방문 예약 희망">모델하우스 방문 예약 희망</option>
-            <option value="전화/문자 자료 상담 희망">전화 / 문자 자료 상담 희망</option>
-          </select>
+      <div class="form-card">
+        <h3>VIP 방문예약 · 관심고객 등록</h3>
+        <p class="sub">아래 버튼을 누르시면 신비주 실장 공식 네이버폼 예약 페이지로 바로 연결됩니다.</p>
+        <div style="background: var(--peach-soft); border: 1px solid var(--peach-border); border-radius: 12px; padding: 16px; margin-bottom: 18px; font-size: 13.5px; line-height: 1.75; color: var(--navy);">
+          <div>✔ <strong>모델하우스 우선 방문 예약</strong> 및 대기 없는 1:1 전담 안내</div>
+          <div>✔ <strong>84㎡(1,300만 원) · 104㎡(1,500만 원)</strong> 축하금 조건 안내</div>
+          <div>✔ 로얄동·로얄층 <strong>잔여세대 및 자금·대출 상담</strong></div>
         </div>
         <div class="form-actions">
-          <button type="submit" class="submit-btn">💬 신비주 실장에게 바로 문자 보내기</button>
+          <a href="https://naver.me/FG3CWEDG" target="_blank" rel="noopener" class="submit-btn" style="display: block; text-align: center;">📝 네이버폼으로 방문예약 신청하기 →</a>
+          <a href="sms:010-5628-0056" style="display: block; text-align: center; padding: 13px; border-radius: 12px; background: var(--peach-soft); border: 1px solid var(--peach-border); color: var(--navy); font-size: 14px; font-weight: 700;">💬 010-5628-0056 문자 문의</a>
         </div>
-        <div class="copy-msg" id="copyMsg">
-          문자 앱이 열리지 않는 환경이라면, 아래 문구가 복사되었으니 <strong>010-5628-0056</strong>으로 붙여넣어 보내주세요!
-        </div>
-      </form>
+      </div>
     </div>
   </section>
 
@@ -914,28 +894,7 @@
   <div class="floating-bar">
     <a href="tel:010-5628-0056" class="f-btn f-call">📞 전화상담</a>
     <a href="sms:010-5628-0056" class="f-btn f-sms">💬 문자문의</a>
-    <a href="#contact" class="f-btn f-vip">VIP 방문예약</a>
+    <a href="https://naver.me/FG3CWEDG" target="_blank" rel="noopener" class="f-btn f-vip">📝 VIP 방문예약</a>
   </div>
-
-  <script>
-    document.getElementById('vipForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      var name = document.getElementById('uName').value.trim();
-      var phone = document.getElementById('uPhone').value.trim();
-      var type = document.getElementById('uType').value;
-      var visit = document.getElementById('uVisit').value;
-      var msg = '[에코델타시티 엘가 로제비앙 상담신청]\n'
-        + '성함: ' + name + '\n'
-        + '연락처: ' + phone + '\n'
-        + '관심타입: ' + type + '\n'
-        + '희망방식: ' + visit;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(msg).catch(function(){});
-      }
-      document.getElementById('copyMsg').style.display = 'block';
-      var sep = /iPhone|iPad|iPod/i.test(navigator.userAgent) ? '&' : '?';
-      window.location.href = 'sms:010-5628-0056' + sep + 'body=' + encodeURIComponent(msg);
-    });
-  </script>
 </body>
 </html>
