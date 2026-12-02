@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>에코델타시티 엘가 로제비앙 | 신비주 실장 직통 분양상담관</title>
+  <meta name="description" content="부산 강서구 에코델타시티 엘가 로제비앙 998세대 분양안내. 84타입 축하금 1,300만 원 · 104타입 축하금 1,500만 원. 신비주 실장 010-5628-0056" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0B162C;
+      --navy-deep: #070F1F;
+      --navy-soft: #14223F;
+      --gold: #C6A463;
+      --gold-light: #E2C992;
+      --ivory: #F7F5F0;
+      --white: #FFFFFF;
+      --text: #1D2432;
+      --muted: #5F6878;
+      --line: rgba(11, 22, 44, 0.10);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--ivory);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 76px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .serif { font-family: 'Noto Serif KR', serif; }
+    a { color: inherit; text-decoration: none; }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 22, 44, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(198, 164, 99, 0.25);
+      color: var(--white);
+    }
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 13px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+    .brand small {
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      color: var(--gold-light);
+      font-weight: 500;
+    }
+    .brand strong {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .nav-links {
+      display: none;
+      gap: 22px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.82);
+    }
+    .nav-links a:hover { color: var(--gold-light); }
+    .top-call {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold), #B28D4A);
+      color: var(--navy-deep);
+      font-weight: 700;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .brand strong { font-size: 17px; }
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 82vh;
+      display: flex;
+      align-items: flex-end;
+      background: var(--navy-deep);
+      color: var(--white);
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url('assets/hero-river.jpg') center/cover no-repeat;
+      filter: brightness(0.62);
+      transform: scale(1.03);
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(7,15,31,0.45) 0%, rgba(7,15,31,0.68) 55%, rgba(7,15,31,0.96) 100%);
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 1080px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 56px 20px 48px;
+    }
+    .hero-badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(226, 201, 146, 0.55);
+      background: rgba(11, 22, 44, 0.65);
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: clamp(30px, 6vw, 48px);
+      line-height: 1.24;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .hero h1 span { color: var(--gold-light); }
+    .hero-sub {
+      font-size: 15px;
+      color: rgba(255,255,255,0.85);
+      max-width: 560px;
+      margin-bottom: 26px;
+    }
+    .benefit-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      max-width: 540px;
+      margin-bottom: 26px;
+    }
+    .benefit-pill {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(198, 164, 99, 0.45);
+      border-radius: 14px;
+      padding: 14px 16px;
+      backdrop-filter: blur(8px);
+    }
+    .benefit-pill small {
+      display: block;
+      font-size: 12px;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 2px;
+    }
+    .benefit-pill strong {
+      font-size: 18px;
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 24px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: var(--navy-deep);
+      font-weight: 700;
+      font-size: 15px;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 22px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.10);
+      border: 1px solid rgba(255,255,255,0.28);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    /* Section */
+    .section {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 64px 20px;
+    }
+    .sec-head {
+      margin-bottom: 30px;
+    }
+    .sec-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: #9A7A3E;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .sec-title {
+      font-size: clamp(23px, 4vw, 32px);
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+    .sec-desc {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Overview Cards */
+    .overview-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(11, 22, 44, 0.05);
+    }
+    .overview-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 768px) {
+      .overview-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .ov-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 22px;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+    .ov-row span { color: var(--muted); font-weight: 500; white-space: nowrap; }
+    .ov-row strong { color: var(--navy); text-align: right; font-weight: 600; }
+
+    /* Premium 6 Grid */
+    .premium-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 640px) { .premium-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 960px) { .premium-grid { grid-template-columns: repeat(3, 1fr); } }
+    .prem-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px 22px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .prem-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(11, 22, 44, 0.07);
+    }
+    .prem-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .prem-card h3 {
+      font-size: 17px;
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    .prem-card p {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* Dark Showcase (Interior & Free Options) */
+    .dark-band {
+      background: var(--navy);
+      color: var(--white);
+      padding: 64px 20px;
+    }
+    .dark-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .dark-band .sec-eyebrow { color: var(--gold-light); }
+    .dark-band .sec-title { color: var(--white); }
+    .dark-band .sec-desc { color: rgba(255,255,255,0.72); }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 26px;
+    }
+    @media (min-width: 640px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+    .gal-item {
+      background: var(--navy-soft);
+      border: 1px solid rgba(198, 164, 99, 0.22);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .gal-item img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+    .gal-cap {
+      padding: 15px 18px;
+    }
+    .gal-cap strong {
+      display: block;
+      font-size: 15px;
+      color: var(--gold-light);
+      margin-bottom: 3px;
+    }
+    .gal-cap span {
+      font-size: 13px;
+      color: rgba(255,255,255,0.78);
+    }
+    .special-opts {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 768px) { .special-opts { grid-template-columns: 1fr 1fr; } }
+    .opt-box {
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: rgba(198, 164, 99, 0.12);
+      border: 1px solid rgba(198, 164, 99, 0.35);
+    }
+    .opt-box strong { color: var(--gold-light); font-size: 15px; display: block; margin-bottom: 4px; }
+    .opt-box p { font-size: 13.5px; color: rgba(255,255,255,0.84); }
+
+    /* VIP Consultation Form */
+    .vip-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (min-width: 820px) { .vip-wrap { grid-template-columns: 1fr 1.15fr; } }
+    .advisor-card {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      border: 1px solid rgba(198, 164, 99, 0.35);
+    }
+    .advisor-label {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      color: var(--gold-light);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .advisor-card h3 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+    .advisor-card p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.78);
+      margin-bottom: 20px;
+    }
+    .advisor-tel {
+      display: block;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 0.02em;
+      margin-bottom: 16px;
+    }
+    .advisor-meta {
+      font-size: 13px;
+      color: rgba(255,255,255,0.78);
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 14px;
+      display: grid;
+      gap: 6px;
+    }
+    .form-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px 22px;
+      box-shadow: 0 12px 30px rgba(11, 22, 44, 0.06);
+    }
+    .form-card h3 {
+      font-size: 19px;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .form-card .sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .field { margin-bottom: 14px; }
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+    .field input, .field select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(11, 22, 44, 0.16);
+      font-size: 14px;
+      font-family: inherit;
+      background: #FCFBFA;
+      color: var(--text);
+    }
+    .field input:focus, .field select:focus {
+      outline: none;
+      border-color: var(--gold);
+      background: var(--white);
+    }
+    .form-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .submit-btn {
+      width: 100%;
+      padding: 15px;
+      border-radius: 12px;
+      border: none;
+      background: var(--navy);
+      color: var(--gold-light);
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .copy-msg {
+      display: none;
+      margin-top: 10px;
+      font-size: 13px;
+      color: #166534;
+      background: #DCFCE7;
+      padding: 10px 12px;
+      border-radius: 10px;
+    }
+
+    /* Location */
+    .loc-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 768px) { .loc-grid { grid-template-columns: 1fr 1fr; } }
+    .loc-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .loc-card small {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.12em;
+      margin-bottom: 6px;
+    }
+    .loc-card h4 { font-size: 17px; color: var(--navy); margin-bottom: 6px; }
+    .loc-card p { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+    .map-btn {
+      display: inline-block;
+      padding: 9px 14px;
+      border-radius: 9px;
+      background: var(--ivory);
+      border: 1px solid var(--line);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-deep);
+      color: rgba(255,255,255,0.62);
+      padding: 32px 20px 44px;
+      font-size: 12.5px;
+      text-align: center;
+    }
+    footer strong { color: var(--gold-light); }
+
+    /* Mobile Floating Bar */
+    .floating-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 60;
+      background: rgba(7, 15, 31, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(198, 164, 99, 0.35);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.2fr;
+      gap: 8px;
+    }
+    .f-btn {
+      text-align: center;
+      padding: 11px 8px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .f-call { background: rgba(255,255,255,0.12); color: var(--white); }
+    .f-sms { background: rgba(255,255,255,0.12); color: var(--white); }
+    .f-vip { background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: var(--navy-deep); }
+    @media (min-width: 768px) {
+      .floating-bar { display: none; }
+      body { padding-bottom: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <small>ECO DELTA CITY</small>
+        <strong>에코델타시티 엘가 로제비앙</strong>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">사업개요</a>
+        <a href="#premium">입지 프리미엄</a>
+        <a href="#interior">실제 세대</a>
+        <a href="#contact">상담·방문예약</a>
+      </nav>
+      <a href="tel:010-5628-0056" class="top-call">📞 010-5628-0056</a>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-inner">
+      <div class="hero-badge">신비주 실장 직통 VIP 분양상담관 · 인스타그램 @bunyang_house</div>
+      <h1 class="serif">서낙동강 맨 앞자리,<br /><span>에코델타시티 엘가 로제비앙</span></h1>
+      <p class="hero-sub">
+        강서선 초역세권(계획)과 더현대 부산(예정)의 중심, 998세대 중대형 민간분양 대단지.
+        분양가 상한제 적용 · 1년 후 전매 가능 조건을 지금 바로 확인하세요.
+      </p>
+      <div class="benefit-strip">
+        <div class="benefit-pill">
+          <small>전용 84㎡ (구 34평)</small>
+          <strong>축하금 1,300만 원</strong>
+        </div>
+        <div class="benefit-pill">
+          <small>전용 104㎡ (구 42평)</small>
+          <strong>축하금 1,500만 원</strong>
+        </div>
+      </div>
+      <div class="hero-ctas">
+        <a href="tel:010-5628-0056" class="btn-primary">📞 신비주 실장 바로 전화하기</a>
+        <a href="#contact" class="btn-ghost">📝 VIP 방문 · 잔여세대 문의</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" class="section">
+    <div class="sec-head">
+      <div class="sec-eyebrow">PROJECT OVERVIEW</div>
+      <h2 class="sec-title serif">에코델타시티 핵심 5BL, 998세대 브랜드 대단지</h2>
+      <p class="sec-desc">모아엘가 · 대광로제비앙이 선보이는 서낙동강변 고품격 주거 공간</p>
+    </div>
+    <div class="overview-card">
+      <div class="overview-grid">
+        <div class="ov-row"><span>단지명</span><strong>에코델타시티 엘가 로제비앙</strong></div>
+        <div class="ov-row"><span>대지위치</span><strong>부산 강서구 에코델타시티 공동 5BL</strong></div>
+        <div class="ov-row"><span>규모</span><strong>지하 1층 ~ 지상 18층, 11개동</strong></div>
+        <div class="ov-row"><span>총 세대수</span><strong>998세대 (84㎡ 788 · 104㎡ 210)</strong></div>
+        <div class="ov-row"><span>주택형 구성</span><strong>84A·B·C / 104A·B</strong></div>
+        <div class="ov-row"><span>주차대수</span><strong>총 1,340대 (세대당 1.34대)</strong></div>
+        <div class="ov-row"><span>분양 조건</span><strong>분양가 상한제 · 1년 후 전매 가능</strong></div>
+        <div class="ov-row"><span>입주 예정</span><strong>2029년 6월 예정</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="premium" class="section" style="padding-top: 10px;">
+    <div class="sec-head">
+      <div class="sec-eyebrow">LOCATION PREMIUM 6</div>
+      <h2 class="sec-title serif">교통·자연·교육·상권·미래가치를 모두 누리는 입지</h2>
+    </div>
+    <div class="premium-grid">
+      <article class="prem-card">
+        <div class="prem-tag">01 · TRAFFIC</div>
+        <h3>강서선 트램 초역세권(계획)</h3>
+        <p>단지 바로 옆 강서선 대부동역(가칭) 도보 1분권 계획 및 부전-마산 복선전철 에코델타시티역(예정) 인접으로 서부산·경남 쾌속 연결.</p>
+      </article>
+      <article class="prem-card">
+        <div class="prem-tag">02 · NATURE</div>
+        <h3>서낙동강 영구조망 &amp; 수변공원</h3>
+        <p>서낙동강 맨 앞자리 영구조망(일부 세대)과 약 5만 평 규모 수변공원·중앙공원이 바로 앞, 도심 속 힐링 공세권.</p>
+      </article>
+      <article class="prem-card">
+        <div class="prem-tag">03 · EDU</div>
+        <h3>유치원·초·중 도보 1분 학세권</h3>
+        <p>단지 앞 유치원·초등학교·중학교(예정)를 도보 1분으로 누리는 안심 통학 환경 및 초등 통학차량 운영 예정.</p>
+      </article>
+      <article class="prem-card">
+        <div class="prem-tag">04 · INFRA</div>
+        <h3>더현대 부산 2027년 오픈(예정)</h3>
+        <p>총 투자 약 9,183억 원 규모 미래형 복합몰 더현대 부산 차량 약 7분 거리! 입주(2029년 6월) 전 완성되는 완성형 상권.</p>
+      </article>
+      <article class="prem-card">
+        <div class="prem-tag">05 · VALUE</div>
+        <h3>약 6,000명 일자리 배후수요</h3>
+        <p>쿠팡 부산 FC, 롯데쇼핑 CFC, BGF리테일, 리노공업 신공장 등 강서구 대형 물류·첨단 산업단지 직주근접 수요.</p>
+      </article>
+      <article class="prem-card">
+        <div class="prem-tag">06 · VISION</div>
+        <h3>가덕도신공항 &amp; 제2에코델타시티</h3>
+        <p>가덕도신공항(계획), 부산신항, 제2에코델타시티(계획), 데이터센터 기회발전특구 등 서부산 핵심 개발 비전의 중심.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="interior" class="dark-band">
+    <div class="dark-inner">
+      <div class="sec-head">
+        <div class="sec-eyebrow">MODEL HOUSE GALLERY</div>
+        <h2 class="sec-title serif">직접 촬영한 실제 모델하우스 내부</h2>
+        <p class="sec-desc">과장 없는 실제 마감과 개방감, 엘가 로제비앙만의 특화 설계를 미리 확인하세요.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gal-item">
+          <img src="assets/unit-living.jpg" alt="엘가 로제비앙 거실" />
+          <div class="gal-cap">
+            <strong>와이드 거실 &amp; 우물천장</strong>
+            <span>넉넉한 개방감과 전 세대 유리난간 시공으로 막힘없는 뷰</span>
+          </div>
+        </div>
+        <div class="gal-item">
+          <img src="assets/unit-kitchen.jpg" alt="엘가 로제비앙 주방" />
+          <div class="gal-cap">
+            <strong>대면형 주방 &amp; 다이닝</strong>
+            <span>아일랜드 조리대와 넉넉한 수납, 통창 맞통풍 설계</span>
+          </div>
+        </div>
+        <div class="gal-item">
+          <img src="assets/unit-bedroom.jpg" alt="엘가 로제비앙 침실" />
+          <div class="gal-cap">
+            <strong>아늑한 마스터 침실</strong>
+            <span>발코니 확장으로 더 넓어진 실사용 공간</span>
+          </div>
+        </div>
+        <div class="gal-item">
+          <img src="assets/unit-hallway.jpg" alt="엘가 로제비앙 복도" />
+          <div class="gal-cap">
+            <strong>깔끔한 복도 &amp; 스마트 월패드</strong>
+            <span>동선 효율을 높인 수납과 스마트 홈 시스템</span>
+          </div>
+        </div>
+      </div>
+      <div class="special-opts">
+        <div class="opt-box">
+          <strong>✨ 전 세대 유리난간 시공</strong>
+          <p>철제 난간 대신 시야를 가리지 않는 고급 유리난간으로 조망과 채광을 극대화했습니다.</p>
+        </div>
+        <div class="opt-box">
+          <strong>✨ 천정형 제습기 · 복합환풍기 무상 제공</strong>
+          <p>타 단지 유상 옵션(약 130만 원 상당)인 제습·환기 특화 시스템을 무상 기본 제공합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="sec-head">
+      <div class="sec-eyebrow">VIP CONSULTATION</div>
+      <h2 class="sec-title serif">신비주 실장 직통 상담 · 관심고객 등록</h2>
+      <p class="sec-desc">방문 예약 고객님께만 안내드리는 로얄동·로얄층 잔여세대 및 축하금 조건을 편하게 문의하세요.</p>
+    </div>
+
+    <div class="vip-wrap">
+      <div class="advisor-card">
+        <div class="advisor-label">DIRECT ADVISOR</div>
+        <h3 class="serif">신비주 분양 실장</h3>
+        <p>모델하우스 방문 예약, 84·104타입 잔여 호실 확인, 자금·대출 상담까지 1:1로 꼼꼼하게 안내해 드립니다.</p>
+        <a href="tel:010-5628-0056" class="advisor-tel">010-5628-0056</a>
+        <div class="advisor-meta">
+          <div>✔ <strong>84타입 축하금 1,300만 원</strong> 특별 지원</div>
+          <div>✔ <strong>104타입 축하금 1,500만 원</strong> 특별 지원</div>
+          <div>✔ 인스타그램 <strong>@bunyang_house</strong> 운영</div>
+        </div>
+      </div>
+
+      <form class="form-card" id="vipForm">
+        <h3>간편 문자 상담 · 방문 예약 신청</h3>
+        <p class="sub">아래 내용을 입력하시면 신비주 실장 직통 문자로 바로 연결됩니다.</p>
+        <div class="field">
+          <label for="uName">성함</label>
+          <input id="uName" type="text" placeholder="예: 홍길동" required />
+        </div>
+        <div class="field">
+          <label for="uPhone">연락처</label>
+          <input id="uPhone" type="tel" placeholder="예: 010-1234-5678" required />
+        </div>
+        <div class="field">
+          <label for="uType">관심 타입</label>
+          <select id="uType">
+            <option value="84타입(34평 · 축하금 1,300만 원)">84타입 (34평 · 축하금 1,300만 원)</option>
+            <option value="104타입(42평 · 축하금 1,500만 원)">104타입 (42평 · 축하금 1,500만 원)</option>
+            <option value="84·104타입 모두 상담 희망">84·104타입 모두 상담 희망</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="uVisit">상담 방식</label>
+          <select id="uVisit">
+            <option value="모델하우스 방문 예약 희망">모델하우스 방문 예약 희망</option>
+            <option value="전화/문자 자료 상담 희망">전화 / 문자 자료 상담 희망</option>
+          </select>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="submit-btn">💬 신비주 실장에게 바로 문자 보내기</button>
+        </div>
+        <div class="copy-msg" id="copyMsg">
+          문자 앱이 열리지 않는 환경이라면, 아래 문구가 복사되었으니 <strong>010-5628-0056</strong>으로 붙여넣어 보내주세요!
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="sec-head">
+      <div class="sec-eyebrow">LOCATION MAP</div>
+      <h2 class="sec-title serif">오시는 길</h2>
+    </div>
+    <div class="loc-grid">
+      <div class="loc-card">
+        <small>MODEL HOUSE</small>
+        <h4>주택전시관</h4>
+        <p>부산광역시 강서구 강동동 4943-11</p>
+        <a class="map-btn" target="_blank" rel="noopener" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EA%B0%95%EC%84%9C%EA%B5%AC%20%EA%B0%95%EB%8F%99%EB%8F%99%204943-11">네이버 지도 보기 →</a>
+      </div>
+      <div class="loc-card">
+        <small>SITE</small>
+        <h4>단지 현장</h4>
+        <p>부산광역시 강서구 강동동 4588-3 (에코델타시티 공동 5BL)</p>
+        <a class="map-btn" target="_blank" rel="noopener" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EA%B0%95%EC%84%9C%EA%B5%AC%20%EA%B0%95%EB%8F%99%EB%8F%99%204588-3">네이버 지도 보기 →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>에코델타시티 엘가 로제비앙</strong> · 직통 상담 <strong>신비주 실장 010-5628-0056</strong></p>
+    <p style="margin-top: 6px;">본 페이지는 신비주 실장 공식 안내용 페이지이며, 최종 계약 조건은 주택전시관 기준에 따릅니다.</p>
+  </footer>
+
+  <div class="floating-bar">
+    <a href="tel:010-5628-0056" class="f-btn f-call">📞 전화상담</a>
+    <a href="sms:010-5628-0056" class="f-btn f-sms">💬 문자문의</a>
+    <a href="#contact" class="f-btn f-vip">VIP 방문예약</a>
+  </div>
+
+  <script>
+    document.getElementById('vipForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var name = document.getElementById('uName').value.trim();
+      var phone = document.getElementById('uPhone').value.trim();
+      var type = document.getElementById('uType').value;
+      var visit = document.getElementById('uVisit').value;
+      var msg = '[에코델타시티 엘가 로제비앙 상담신청]\n'
+        + '성함: ' + name + '\n'
+        + '연락처: ' + phone + '\n'
+        + '관심타입: ' + type + '\n'
+        + '희망방식: ' + visit;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(msg).catch(function(){});
+      }
+      document.getElementById('copyMsg').style.display = 'block';
+      var sep = /iPhone|iPad|iPod/i.test(navigator.userAgent) ? '&' : '?';
+      window.location.href = 'sms:010-5628-0056' + sep + 'body=' + encodeURIComponent(msg);
+    });
+  </script>
+</body>
+</html>
