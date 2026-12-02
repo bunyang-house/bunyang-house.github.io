@@ -30,6 +30,8 @@
       background: var(--ivory);
       color: var(--text);
       line-height: 1.6;
+      word-break: keep-all;
+      overflow-wrap: break-word;
       padding-bottom: 76px;
       -webkit-font-smoothing: antialiased;
     }
@@ -145,6 +147,11 @@
       margin-bottom: 14px;
     }
     .hero h1 span { color: var(--gold-light); }
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 28px; }
+      .benefit-pill { padding: 13px 13px; }
+      .benefit-pill strong { font-size: 17px; }
+    }
     .hero-sub {
       font-size: 15px;
       color: rgba(255,255,255,0.85);
