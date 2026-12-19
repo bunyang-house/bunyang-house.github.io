@@ -7,7 +7,8 @@
 
 - 운영자: 신비주 분양 실장 (브랜드명: 분양하우스)
 - 직통 상담 전화: 010-5628-0056 (전화·문자 모두 가능)
-- 홈페이지: https://bunyang-house.github.io/
+- 홈페이지(엘가 로제비앙): https://bunyang-house.github.io/
+- 홈페이지(금강펜테리움 에코리버): https://bunyang-house.github.io/geumgang/
 - 네이버 블로그: https://blog.naver.com/shin-biju
 - 유튜브: https://www.youtube.com/@분양하우스-w9u
 - 인스타그램: https://www.instagram.com/bunyang_house/
@@ -35,6 +36,7 @@
 
 ## 금강펜테리움 에코리버 (공동 6BL)
 
+- 홈페이지: https://bunyang-house.github.io/geumgang/
 - 위치: 부산광역시 강서구 강동동 에코델타시티 공동 6BL
 - 규모: 지하 2층~지상 18층, 6개동, 총 358세대 (59A 183세대 · 59B 175세대), 전용 59㎡ 두 타입
 - 공급금액: 59A 4억 3,200만~5억 1,100만 원 / 59B 4억 3,100만~5억 3,200만 원
